@@ -1,0 +1,108 @@
+{
+  "image_name": "000351.png",
+  "depth_name": "000351_depth.npy",
+  "label_name": "000351.txt",
+  "camera_name": "ee_side_depth_cam",
+  "image_width": 640,
+  "image_height": 480,
+  "T_wc": [
+    [
+      -0.007060357796955241,
+      -0.9992215331962643,
+      -0.038813386153304645,
+      1.3099960970463658
+    ],
+    [
+      -0.9997726216720622,
+      0.007834613710647087,
+      -0.01983239226559844,
+      0.7398215118180095
+    ],
+    [
+      0.020121041293894325,
+      0.0386645370450948,
+      -0.9990496470508049,
+      1.328680943054051
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "camera_intrinsics": [
+    [
+      577.2952880859375,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      432.9714660644531,
+      240.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "instances": [
+    {
+      "instance_id": 25,
+      "class_id": 0,
+      "class_name": "apple",
+      "body_name": "Apple",
+      "geom_name": null,
+      "visible_pixel_count": 1445,
+      "bbox_xyxy": [
+        340,
+        0,
+        389,
+        34
+      ],
+      "visible_ratio": null,
+      "world_center_visible": [
+        1.5642170906066895,
+        0.6867588758468628,
+        0.790177583694458
+      ],
+      "visible_bbox3d_extent": [
+        0.033629417419433594,
+        0.04679602384567261,
+        0.06396937370300293
+      ],
+      "body_pose": {
+        "body_name": "Apple",
+        "world_pos": [
+          1.5325969947326539,
+          0.677660341526653,
+          0.8124108655582313
+        ],
+        "world_quat_wxyz": [
+          0.5041889363299887,
+          -0.8175419970807111,
+          0.0908247653289718,
+          -0.2630008773647993
+        ]
+      }
+    }
+  ],
+  "scene_mode": "random_clutter",
+  "stable": true,
+  "requested_num_objects": 3,
+  "exported_num_instances": 1,
+  "scene_seed": 42,
+  "sample_seed": 1724590162,
+  "export_timestamp": "2026-04-14T14:34:08.101533+00:00",
+  "class_names": [
+    "apple",
+    "banana",
+    "bottle",
+    "cup",
+    "scissors",
+    "mouse",
+    "screwdriver"
+  ]
+}

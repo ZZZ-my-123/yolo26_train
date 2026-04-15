@@ -1,0 +1,264 @@
+{
+  "image_name": "000998.png",
+  "depth_name": "000998_depth.npy",
+  "label_name": "000998.txt",
+  "camera_name": "ee_side_depth_cam",
+  "image_width": 640,
+  "image_height": 480,
+  "T_wc": [
+    [
+      -0.0003126470888481503,
+      -0.9984862821697164,
+      -0.05500042336832536,
+      1.3326758467019266
+    ],
+    [
+      -0.9998383571865473,
+      0.0013008496179817972,
+      -0.017932297364735117,
+      0.7301267241343725
+    ],
+    [
+      0.017976700206203695,
+      0.054985926464583564,
+      -0.9983252907447189,
+      1.3128890585064206
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "camera_intrinsics": [
+    [
+      577.2952880859375,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      432.9714660644531,
+      240.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "instances": [
+    {
+      "instance_id": 25,
+      "class_id": 0,
+      "class_name": "apple",
+      "body_name": "Apple",
+      "geom_name": null,
+      "visible_pixel_count": 2138,
+      "bbox_xyxy": [
+        314,
+        237,
+        362,
+        297
+      ],
+      "visible_ratio": null,
+      "world_center_visible": [
+        1.2701594829559326,
+        0.7039940357208252,
+        0.7938593626022339
+      ],
+      "visible_bbox3d_extent": [
+        0.0746614933013916,
+        0.044789135456085205,
+        0.036225736141204834
+      ],
+      "body_pose": {
+        "body_name": "Apple",
+        "world_pos": [
+          1.2279409050278394,
+          0.6468723341750323,
+          0.7737288641599374
+        ],
+        "world_quat_wxyz": [
+          -0.3790001032207455,
+          0.6295388482434772,
+          0.6281788333170217,
+          0.255795061882372
+        ]
+      }
+    },
+    {
+      "instance_id": 26,
+      "class_id": 2,
+      "class_name": "bottle",
+      "body_name": "bottle",
+      "geom_name": null,
+      "visible_pixel_count": 9772,
+      "bbox_xyxy": [
+        319,
+        74,
+        417,
+        236
+      ],
+      "visible_ratio": null,
+      "world_center_visible": [
+        1.4149761199951172,
+        0.672452986240387,
+        0.7903913259506226
+      ],
+      "visible_bbox3d_extent": [
+        0.19215619564056396,
+        0.08990377187728882,
+        0.05090838670730591
+      ],
+      "body_pose": {
+        "body_name": "bottle",
+        "world_pos": [
+          1.4900998332237145,
+          0.6728333930994949,
+          0.7397424869331926
+        ],
+        "world_quat_wxyz": [
+          0.19829439794598197,
+          -0.5957354209932412,
+          -0.3857838947196872,
+          0.6759803447528308
+        ]
+      }
+    },
+    {
+      "instance_id": 27,
+      "class_id": 5,
+      "class_name": "mouse",
+      "body_name": "mouse",
+      "geom_name": null,
+      "visible_pixel_count": 5485,
+      "bbox_xyxy": [
+        396,
+        88,
+        518,
+        273
+      ],
+      "visible_ratio": null,
+      "world_center_visible": [
+        1.3580763339996338,
+        0.5739966034889221,
+        0.7578973770141602
+      ],
+      "visible_bbox3d_extent": [
+        0.22553563117980957,
+        0.12745249271392822,
+        0.054885923862457275
+      ],
+      "body_pose": {
+        "body_name": "mouse",
+        "world_pos": [
+          1.3522654936398253,
+          0.517923213785851,
+          0.7324670133822793
+        ],
+        "world_quat_wxyz": [
+          -0.6403382659818896,
+          0.0071755557694876,
+          -0.004641460635639982,
+          -0.7680454891227944
+        ]
+      }
+    },
+    {
+      "instance_id": 28,
+      "class_id": 3,
+      "class_name": "cup",
+      "body_name": "cup",
+      "geom_name": null,
+      "visible_pixel_count": 5553,
+      "bbox_xyxy": [
+        537,
+        137,
+        632,
+        215
+      ],
+      "visible_ratio": null,
+      "world_center_visible": [
+        1.3820430040359497,
+        0.4965425133705139,
+        0.8066577315330505
+      ],
+      "visible_bbox3d_extent": [
+        0.09055888652801514,
+        0.05800238251686096,
+        0.07997369766235352
+      ],
+      "body_pose": {
+        "body_name": "cup",
+        "world_pos": [
+          1.334336264623348,
+          0.3989508098168291,
+          0.7849607249834167
+        ],
+        "world_quat_wxyz": [
+          -0.7120627892092486,
+          -0.1441929867170513,
+          -0.6525544278371177,
+          -0.21528512608941067
+        ]
+      }
+    },
+    {
+      "instance_id": 30,
+      "class_id": 1,
+      "class_name": "banana",
+      "body_name": "Banana",
+      "geom_name": null,
+      "visible_pixel_count": 3790,
+      "bbox_xyxy": [
+        375,
+        64,
+        448,
+        217
+      ],
+      "visible_ratio": null,
+      "world_center_visible": [
+        1.4249088764190674,
+        0.6214264631271362,
+        0.7732526063919067
+      ],
+      "visible_bbox3d_extent": [
+        0.19377827644348145,
+        0.06657350063323975,
+        0.0430794358253479
+      ],
+      "body_pose": {
+        "body_name": "Banana",
+        "world_pos": [
+          1.3260004974033535,
+          0.587963654668425,
+          0.7364632187722541
+        ],
+        "world_quat_wxyz": [
+          0.7354349616406012,
+          0.6610920701274997,
+          0.10477543650054173,
+          0.1054267514312494
+        ]
+      }
+    }
+  ],
+  "scene_mode": "random_clutter",
+  "stable": true,
+  "requested_num_objects": 5,
+  "exported_num_instances": 5,
+  "scene_seed": 42,
+  "sample_seed": 1152082830,
+  "export_timestamp": "2026-04-14T15:42:52.148560+00:00",
+  "class_names": [
+    "apple",
+    "banana",
+    "bottle",
+    "cup",
+    "scissors",
+    "mouse",
+    "screwdriver"
+  ]
+}

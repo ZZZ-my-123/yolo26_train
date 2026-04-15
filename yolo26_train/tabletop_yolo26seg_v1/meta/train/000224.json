@@ -1,0 +1,108 @@
+{
+  "image_name": "000224.png",
+  "depth_name": "000224_depth.npy",
+  "label_name": "000224.txt",
+  "camera_name": "ee_side_depth_cam",
+  "image_width": 640,
+  "image_height": 480,
+  "T_wc": [
+    [
+      0.029052788362659898,
+      -0.9986701363750046,
+      -0.042589836828557506,
+      1.3169200449995022
+    ],
+    [
+      -0.9995496211348004,
+      -0.028705208244667966,
+      -0.008750194792510064,
+      0.7332267607325816
+    ],
+    [
+      0.00751600809147371,
+      0.04282487282361651,
+      -0.9990543227923144,
+      1.3382588480781459
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "camera_intrinsics": [
+    [
+      577.2952880859375,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      432.9714660644531,
+      240.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "instances": [
+    {
+      "instance_id": 26,
+      "class_id": 2,
+      "class_name": "bottle",
+      "body_name": "bottle",
+      "geom_name": null,
+      "visible_pixel_count": 7642,
+      "bbox_xyxy": [
+        206,
+        112,
+        290,
+        244
+      ],
+      "visible_ratio": null,
+      "world_center_visible": [
+        1.3569120168685913,
+        0.7947499752044678,
+        0.7867895364761353
+      ],
+      "visible_bbox3d_extent": [
+        0.17085790634155273,
+        0.07896673679351807,
+        0.03378862142562866
+      ],
+      "body_pose": {
+        "body_name": "bottle",
+        "world_pos": [
+          1.2705626906726493,
+          0.8349320362271565,
+          0.7916102860107402
+        ],
+        "world_quat_wxyz": [
+          -0.42311988133646666,
+          -0.6179221856544604,
+          -0.3495366415554647,
+          -0.5629972244194053
+        ]
+      }
+    }
+  ],
+  "scene_mode": "random_clutter",
+  "stable": true,
+  "requested_num_objects": 4,
+  "exported_num_instances": 1,
+  "scene_seed": 42,
+  "sample_seed": 1381155792,
+  "export_timestamp": "2026-04-14T14:20:32.403977+00:00",
+  "class_names": [
+    "apple",
+    "banana",
+    "bottle",
+    "cup",
+    "scissors",
+    "mouse",
+    "screwdriver"
+  ]
+}

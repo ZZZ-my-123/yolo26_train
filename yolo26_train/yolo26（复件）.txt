@@ -1,0 +1,18 @@
+运行
+bash setup_yolo26_train_env.sh yolo26_train
+
+训练
+conda activate yolo26_train
+export CUDA_VISIBLE_DEVICES=3
+
+yolo segment train \
+  model=/home/zgj/yolo26s-seg.pt \
+  data=/home/zgj/Zgj/manipulator_grasp/YOLO_World-SAM-GraspNet/datasets/tabletop_yolo26seg_v1/tabletop_seg.yaml \
+  epochs=100 \
+  imgsz=640 \
+  batch=16 \
+  device=0 \
+  workers=8 \
+  project=/home/zgj/Zgj/manipulator_grasp/YOLO_World-SAM-GraspNet/runs_tabletop \
+  name=yolo26s_seg_v1
+

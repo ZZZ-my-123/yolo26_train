@@ -1,0 +1,12 @@
+path: /home/zgj/Zgj/manipulator_grasp/YOLO_World-SAM-GraspNet/datasets/tabletop_yolo26seg_v1
+train: images/train
+val: images/val
+nc: 7
+names:
+  0: apple
+  1: banana
+  2: bottle
+  3: cup
+  4: scissors
+  5: mouse
+  6: screwdriver
